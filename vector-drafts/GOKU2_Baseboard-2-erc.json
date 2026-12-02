@@ -1,0 +1,128 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T18:23:06",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d798cf87-d358-4e2e-9d04-48b4ba3f7056",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'GOKU2'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [CN3722]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.508
+                            },
+                            "uuid": "e0f6bc25-7caa-43c6-9aa4-64db7893ce85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR028 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 5.2146,
+                                "y": 0.5588
+                            },
+                            "uuid": "c20bd9b3-2da4-4034-8f26-d9d0bb348fbe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0584 mm",
+                            "pos": {
+                                "x": 5.1816,
+                                "y": 0.5334
+                            },
+                            "uuid": "60cc84df-5eff-42f5-b06d-601a35bfa2e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J_L298N_PWR Pin 2 [Pin_2, Passive, Line]",
+                            "pos": {
+                                "x": 5.24,
+                                "y": 0.5588
+                            },
+                            "uuid": "950055c8-e9c1-47a9-a963-0c5615259edd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0254 mm",
+                            "pos": {
+                                "x": 5.24,
+                                "y": 0.5588
+                            },
+                            "uuid": "d013ce74-f8ab-4704-8476-7adc82110f9c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0584 mm",
+                            "pos": {
+                                "x": 5.24,
+                                "y": 0.5842
+                            },
+                            "uuid": "5efff811-8cd2-46f7-9178-b2a84dee7a53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                }
+            ]
+        }
+    ],
+    "source": "GOKU2_Baseboard-2.kicad_sch"
+}

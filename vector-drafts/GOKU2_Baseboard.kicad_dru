@@ -1,0 +1,7 @@
+(version 1)
+(rule "CN3722 TSSOP-16 fine pitch"
+  (constraint clearance (min 0.2mm))
+  (condition "A.intersectsCourtyard('U1') && B.intersectsCourtyard('U1')"))
+(rule "GND pours: one spoke is enough, every GND pad also has its own via or plated hole to In1"
+  (constraint min_resolved_spokes 1)
+  (condition "A.NetName == 'GND' || B.NetName == 'GND'"))
